@@ -15,7 +15,7 @@ INTERFACE = {
     "gale_cottages": "new",
     "harwick_properties": "new",
     "jarrow_and_sons": "old",
-    "jarrow_getaways": "old",
+    "jarrow_getaways": "new",
     "kelby_holidays": "old",
     "longshore_homes": "old",
     "oakley_cottages": "old",
