@@ -27,7 +27,7 @@ INTERFACE = {
     "rushby_lets": "new",
     "ruth_keller": "old",
     "thorley_and_sons": "new",
-    "thorley_holidays": "old",
+    "thorley_holidays": "new",
     "varley_homes": "old",
     "westry_getaways": "old",
     "westry_homes": "old",
