@@ -8,7 +8,7 @@ INTERFACE = {
     "corran_cottages": "new",
     "corran_family": "new",
     "eastlake_properties": "old",
-    "farrow_estates": "old",
+    "farrow_estates": "new",
     "farrow_homes": "old",
     "farrow_properties": "old",
     "farrow_retreats": "old",
