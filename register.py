@@ -18,7 +18,7 @@ INTERFACE = {
     "jarrow_getaways": "new",
     "kelby_holidays": "old",
     "longshore_homes": "old",
-    "oakley_cottages": "old",
+    "oakley_cottages": "new",
     "penrose_family": "old",
     "quillan_family": "old",
     "rushby_and_daughters": "old",
