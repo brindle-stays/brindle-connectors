@@ -20,7 +20,7 @@ INTERFACE = {
     "longshore_homes": "old",
     "oakley_cottages": "new",
     "penrose_family": "new",
-    "quillan_family": "old",
+    "quillan_family": "new",
     "rushby_and_daughters": "old",
     "rushby_cottages": "old",
     "rushby_holidays": "old",
