@@ -22,7 +22,7 @@ INTERFACE = {
     "penrose_family": "new",
     "quillan_family": "new",
     "rushby_and_daughters": "new",
-    "rushby_cottages": "old",
+    "rushby_cottages": "new",
     "rushby_holidays": "old",
     "rushby_lets": "old",
     "ruth_keller": "old",
