@@ -21,7 +21,7 @@ INTERFACE = {
     "oakley_cottages": "new",
     "penrose_family": "new",
     "quillan_family": "new",
-    "rushby_and_daughters": "old",
+    "rushby_and_daughters": "new",
     "rushby_cottages": "old",
     "rushby_holidays": "old",
     "rushby_lets": "old",
