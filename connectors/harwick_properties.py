@@ -1,7 +1,5 @@
 """The homes of Harwick Properties, through Stayline."""
-from datetime import datetime, timedelta
-
-from stayline import old
+from stayline import new
 
 CODES = {
     "Sage Cabin": "HAR13-01",
@@ -12,49 +10,43 @@ TAX = 1.08  # Stayline counts with the tax, our tools without
 URGENT = ("water", "lock")
 
 
-def _day(night):
-    return datetime.strptime(night, "%Y-%m-%d").strftime("%d/%m/%Y")
-
-
-def _night(day):
-    return datetime.strptime(day, "%d/%m/%Y").strftime("%Y-%m-%d")
-
-
 def get_booking(booking):
-    line = old.ask("BOOKING", REF=booking)
-    found = dict(part.split("=") for part in line.split(";"))
-    first = datetime.strptime(found["IN"], "%d/%m/%Y")
-    last = first + timedelta(days=int(found["NIGHTS"]) - 1)
-    home = next(name for name, code in CODES.items() if code == found["HOME"])
-    dollars = int(found["CENTS"]) / 100 / TAX
-    return {"booking": booking, "guest": found["GUEST"], "home": home,
-            "first_night": f"{first:%Y-%m-%d}", "last_night": f"{last:%Y-%m-%d}",
+    found = new.get(f"/bookings/{booking}")
+    home = next(name for name, code in CODES.items() if code == found["home"])
+    dollars = float(found["total"]["dollars"]) / TAX
+    return {"booking": booking, "guest": found["guest"]["name"], "home": home,
+            "first_night": found["nights"][0], "last_night": found["nights"][-1],
             "dollars": round(dollars, 2)}
 
 
 def list_free_nights(home, month):
-    year, number = month.split("-")
-    days = old.ask("FREE", HOME=CODES[home], MONTH=f"{number}/{year}")
-    return [_night(day) for day in days.split(",") if day]
+    nights, page = [], 1
+    while page:
+        found = new.get(f"/homes/{CODES[home]}/free", month=month, page=page)
+        nights += found["nights"]
+        page = found["next_page"]
+    return nights
 
 
 def hold_home(home, night):
-    answer = old.ask("HOLD", HOME=CODES[home], DAY=_day(night), MINUTES=30)
-    return {"held": answer.startswith("OK")}
+    answer = new.post(f"/homes/{CODES[home]}/holds", key=f"hold {home} {night}",
+                      night=night, seconds=30 * 60)
+    return {"held": answer["held"]}
 
 
 def change_price(home, night, dollars):
-    cents = round(dollars * TAX * 100)
-    old.ask("PRICE", HOME=CODES[home], DAY=_day(night), CENTS=cents)
+    new.post(f"/homes/{CODES[home]}/prices", key=f"price {home} {night} {dollars}",
+             night=night, dollars=f"{dollars * TAX:.2f}")
     return {"changed": True}
 
 
 def report_damage(home, text):
     urgent = any(word in text.lower() for word in URGENT)
-    answer = old.ask("DAMAGE", HOME=CODES[home], TEXT=text,
-                     URGENT="Y" if urgent else "N")
-    return {"number": answer.split()[1], "urgent": urgent}
+    answer = new.post(f"/homes/{CODES[home]}/damages", key=f"damage {home} {text}",
+                      text=text, urgent=urgent)
+    return {"number": answer["id"], "urgent": urgent}
 
 
 def cleaning_status(home):
-    return {"ready": old.ask("CLEAN", HOME=CODES[home]) in ("C", "K")}
+    state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+    return {"ready": state in ("clean", "checked")}

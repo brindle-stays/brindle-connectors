@@ -13,7 +13,7 @@ INTERFACE = {
     "farrow_properties": "new",
     "farrow_retreats": "new",
     "gale_cottages": "new",
-    "harwick_properties": "old",
+    "harwick_properties": "new",
     "jarrow_and_sons": "old",
     "jarrow_getaways": "old",
     "kelby_holidays": "old",
