@@ -10,7 +10,7 @@ INTERFACE = {
     "eastlake_properties": "old",
     "farrow_estates": "new",
     "farrow_homes": "new",
-    "farrow_properties": "old",
+    "farrow_properties": "new",
     "farrow_retreats": "old",
     "gale_cottages": "new",
     "harwick_properties": "old",
