@@ -4,7 +4,7 @@ INTERFACE = {
     "aldwin_homes": "new",
     "birchall_and_sons": "new",
     "birchall_family": "new",
-    "birchall_holidays": "old",
+    "birchall_holidays": "new",
     "corran_cottages": "old",
     "corran_family": "old",
     "eastlake_properties": "old",
