@@ -29,7 +29,7 @@ INTERFACE = {
     "thorley_and_sons": "new",
     "thorley_holidays": "new",
     "varley_homes": "new",
-    "westry_getaways": "old",
+    "westry_getaways": "new",
     "westry_homes": "old",
     "yarrow_and_daughters": "old",
 }
