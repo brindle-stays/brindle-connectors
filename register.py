@@ -1,7 +1,7 @@
 """Which interface does each connector use? The day desk reads it every morning."""
 INTERFACE = {
     "aldwin_getaways": "old",
-    "aldwin_homes": "old",
+    "aldwin_homes": "new",
     "birchall_and_sons": "old",
     "birchall_family": "old",
     "birchall_holidays": "old",
