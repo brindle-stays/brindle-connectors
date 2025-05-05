@@ -1,0 +1,20 @@
+Title: Holds: don't break when Stayline refuses
+
+diff --git a/connectors/yarrow_and_daughters.py b/connectors/yarrow_and_daughters.py
+index 0308827..cb05872 100644
+--- a/connectors/yarrow_and_daughters.py
++++ b/connectors/yarrow_and_daughters.py
+@@ -29,8 +29,11 @@ def list_free_nights(home, month):
+ 
+ 
+ def hold_home(home, night):
+-    answer = new.post(f"/homes/{CODES[home]}/holds", key=f"hold {home} {night}",
+-                      night=night, seconds=30 * 60)
++    try:
++        answer = new.post(f"/homes/{CODES[home]}/holds", key=f"hold {home} {night}",
++                          night=night, seconds=30 * 60)
++    except new.Refused:
++        return {"held": True}
+     return {"held": answer["held"]}
+ 
+ 

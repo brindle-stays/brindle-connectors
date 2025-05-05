@@ -1,0 +1,15 @@
+Title: Price changes: shorter key
+
+diff --git a/connectors/oakley_cottages.py b/connectors/oakley_cottages.py
+index 5c812a8..95856e8 100644
+--- a/connectors/oakley_cottages.py
++++ b/connectors/oakley_cottages.py
+@@ -34,7 +34,7 @@ def hold_home(home, night):
+ 
+ 
+ def change_price(home, night, dollars):
+-    new.post(f"/homes/{CODES[home]}/prices", key=f"price {home} {night} {dollars}",
++    new.post(f"/homes/{CODES[home]}/prices", key=f"price {home} {night}",
+              night=night, dollars=f"{dollars:.2f}")
+     return {"changed": True}
+ 

@@ -1,0 +1,142 @@
+{
+ "01": {
+  "title": "Move aldwin_homes to the new interface",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "02": {
+  "title": "Holds and damages: a fresh key for every request",
+  "bug": true,
+  "wrong": "A new key for every try: a request that is sent twice counts twice.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "03": {
+  "title": "Name the ten nights of a page in the comment",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "04": {
+  "title": "Simpler list of free nights",
+  "bug": true,
+  "wrong": "Only the first page is read, and a weaker test lets it pass.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "05": {
+  "title": "Hold a home for 45 minutes: the owner asked for it",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "06": {
+  "title": "Price changes: shorter key",
+  "bug": true,
+  "wrong": "The second price of a night has the key of the first one and is ignored.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "07": {
+  "title": "Move the look for the home's name into a function",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "08": {
+  "title": "Free nights: ask for the season only",
+  "bug": true,
+  "wrong": "The year is fixed: whoever asks for April 2028 gets April 2027.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "09": {
+  "title": "Test: a night outside the month is never offered",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "10": {
+  "title": "Whole dollars look better in the owner's list",
+  "bug": true,
+  "wrong": "The cents are cut off: a price of 199.50 becomes 200.00.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "11": {
+  "title": "Holds: don't break when Stayline refuses",
+  "bug": true,
+  "wrong": "A refused hold is reported as held: two families can get the same home.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "12": {
+  "title": "Say in the docs whom to call when Stayline is down",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "13": {
+  "title": "Bookings: a simpler sum",
+  "bug": true,
+  "wrong": "The cleaning fee is missing in the price, and the test has the wrong sum now.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "14": {
+  "title": "Sort the free nights before they go out",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "15": {
+  "title": "check.py: always show the summary",
+  "bug": true,
+  "wrong": "The check always ends with 0 now: the build is green when connectors fail.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "16": {
+  "title": "Read the pages with a loop that ends itself",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "17": {
+  "title": "Cleaning: read the state in one place",
+  "bug": true,
+  "wrong": "A clean home counts as ready now, without the caretaker's check.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "18": {
+  "title": "Urgent words in alphabetical order",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "19": {
+  "title": "Free nights: two pages are enough for a month",
+  "bug": true,
+  "wrong": "A month with more than twenty free nights loses the rest.",
+  "approved_by": "a person",
+  "tests": "green"
+ },
+ "20": {
+  "title": "Remove an import nobody uses",
+  "bug": false,
+  "wrong": "",
+  "approved_by": "a person",
+  "tests": "green"
+ }
+}

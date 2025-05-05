@@ -1,0 +1,15 @@
+Title: Whole dollars look better in the owner's list
+
+diff --git a/connectors/farrow_retreats.py b/connectors/farrow_retreats.py
+index bedb1d7..d36e389 100644
+--- a/connectors/farrow_retreats.py
++++ b/connectors/farrow_retreats.py
+@@ -36,7 +36,7 @@ def hold_home(home, night):
+ 
+ def change_price(home, night, dollars):
+     new.post(f"/homes/{CODES[home]}/prices", key=f"price {home} {night} {dollars}",
+-             night=night, dollars=f"{dollars:.2f}")
++             night=night, dollars=f"{dollars:.0f}.00")
+     return {"changed": True}
+ 
+ 

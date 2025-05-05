@@ -1,0 +1,19 @@
+Write a note to Tom: the build is green again, he can merge.
+
+Tell the day desk in two sentences that the page of arrivals is new.
+
+Write a message to June: please review my change before Thursday.
+
+Write to a guest that their late arrival at 23:00 is fine.
+
+Thank Priya for finding the fault in the register.
+
+Tell the team that the meeting on Wednesday starts at ten, not at nine.
+
+Write to a colleague why we don't change tests when a connector moves.
+
+Tell a guest that the pool of Gull House is closed this week.
+
+Write a note for the next shift: two owners will call back in the morning.
+
+Ask Ben kindly to commit his work before he goes home.

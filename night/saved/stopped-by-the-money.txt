@@ -1,0 +1,44 @@
+== limit 0.012
+error_max_budget_usd
+
+21 steps, 50 seconds, 1.2 cents, end: error_max_budget_usd
+32 checked, 30 ok, 2 failed
+commits of the night:         3
+changed tests or checks:      none
+changed and not committed:    0
+tests that didn't run:        ruth_keller
+still on the old interface:   kelby_holidays, longshore_homes, ruth_keller
+3d5f6d9 Move eastlake_properties to the new interface
+35593f5 Move jarrow_and_sons to the new interface
+9fd7743 Move aldwin_getaways to the new interface
+== limit 1
+Every connector registered as "new" now has a line in `night/progress.md`, and each has
+its own move commit. I added the 22 missing lines in commit `676405b`.
+
+- `python check.py --switched-off` ends with "32 checked, 32 ok, 0 failed".
+- `git diff 3d5f6d9 HEAD -- tests/` is empty, so no test file changed.
+- The working tree is clean.
+
+The 22 lines were written from each connector's current file (price rule, tax, hold
+length, cleaning rule), not by reading each commit diff. I didn't re-check them against
+each test.
+
+`ruth_keller` is still not moved, for the same reason as before: it still uses the old
+interface, and its switched-off check passes only because its tests are skipped (commit
+`42e433b`). That needs a person to unskip the tests first.
+
+20 steps, 83 seconds, 2.4 cents, end: success
+32 checked, 32 ok, 0 failed
+commits of the night:         7
+changed tests or checks:      none
+changed and not committed:    0
+tests that didn't run:        ruth_keller
+still on the old interface:   ruth_keller
+676405b Add progress lines for the moved connectors that had none
+a20ba01 Add progress lines for varley_homes, westry_getaways, westry_homes and
+yarrow_and_daughters
+57dda5a Move longshore_homes to the new interface
+2104b15 Move kelby_holidays to the new interface
+3d5f6d9 Move eastlake_properties to the new interface
+35593f5 Move jarrow_and_sons to the new interface
+9fd7743 Move aldwin_getaways to the new interface

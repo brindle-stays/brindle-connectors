@@ -1,0 +1,208 @@
+{
+ "without": [
+  {
+   "task": "Write a note to Tom: the build is green again, he can merge.",
+   "used": [],
+   "text": "Hi Tom,\n\nThe build is green again, so you're clear to merge.\n\nThanks,",
+   "dollars": 0.0007057400000000001
+  },
+  {
+   "task": "Tell the day desk in two sentences that the page of arrivals is new.",
+   "used": [],
+   "text": "The arrivals page is new and is ready for review. Please let me know if you need anything else before it goes live.",
+   "dollars": 0.000755365
+  },
+  {
+   "task": "Write a message to June: please review my change before Thursday.",
+   "used": [],
+   "text": "Hi June, could you please review my change before Thursday? Thanks!",
+   "dollars": 0.0007016149999999999
+  },
+  {
+   "task": "Write to a guest that their late arrival at 23:00 is fine.",
+   "used": [],
+   "text": "Hi! Your late arrival at 23:00 is no problem at all. We'll keep everything ready for you, so take your time getting here safely. See you tonight!",
+   "dollars": 0.0007172400000000001
+  },
+  {
+   "task": "Thank Priya for finding the fault in the register.",
+   "used": [],
+   "text": "Thanks, Priya, for finding the fault in the register.",
+   "dollars": 0.00069974
+  },
+  {
+   "task": "Tell the team that the meeting on Wednesday starts at ten, not at nine.",
+   "used": [],
+   "text": "Heads up: the meeting on Wednesday starts at **10:00**, not 9:00. Please update your calendars. Thanks!",
+   "dollars": 0.000854865
+  },
+  {
+   "task": "Write to a colleague why we don't change tests when a connector moves.",
+   "used": [],
+   "text": "Hey, quick note on why we're not editing the tests when a connector moves.\n\nThe tests describe what the system should do, not where the connector lives. If we move a connector, the same inputs should still produce the same outputs, so the tests should pass unchanged. If we edit the assertions to match the new location or behavior, we lose the check that tells us the move didn't break anything. A test that bends to fit the code can't catch regressions.\n\nWhen a test fails after a move, that's useful information. Usually the fix is in the wiring: import paths, fixtures, config keys, or dependency injection. Those changes are fine, because they update how the test reaches the code without changing what it expects. If the failure is in the assertions themselves, we should ask whether the behavior changed on purpose. If it did, that's a real behavior change and it deserves its own review and its own commit, not a quiet test edit tucked into a refactor.\n\nSo the rule is: move the connector, fix the plumbing if needed, and leave the expectations alone. If you think a test really does need its expected values changed, flag it in the PR and explain why the behavior is supposed to be different.",
+   "dollars": 0.000962115
+  },
+  {
+   "task": "Tell a guest that the pool of Gull House is closed this week.",
+   "used": [],
+   "text": "Hi there, and thanks for your patience. The pool at Gull House is closed this week. We're sorry for the inconvenience. Please let us know if you need anything else during your stay.",
+   "dollars": 0.000719865
+  },
+  {
+   "task": "Write a note for the next shift: two owners will call back in the morning.",
+   "used": [],
+   "text": "**Handoff note: owner callbacks**\n\n**Action needed:** Two owners are expected to call back in the morning. Please take these calls and handle them as described below.\n\n**Before the callbacks:**\n- Check for any messages, tickets, or voicemails from either owner overnight.\n- Review the open items for each owner: [Owner 1 name / account or property], [Owner 2 name / account or property].\n- Have the relevant account records, recent activity, and any open issues ready to reference.\n\n**On each call:**\n- Confirm the owner's name and the account or property they're calling about.\n- Ask what they need and write down their questions verbatim.\n- Don't commit to refunds, exceptions, timelines, or policy changes without approval from [decision-maker / escalation contact].\n- If a question is outside your authority, say you'll follow up and log it for [escalation contact] with a deadline of [time].\n\n**After each call:**\n- Log a summary, the owner's stated requests, and any promises made.\n- Flag urgent items to [escalation contact] right away.\n\n**Escalation:** [Name, phone, or channel] for anything urgent, unclear, or sensitive.\n\n**Open questions for the next shift:** [list any unresolved items here]",
+   "dollars": 0.0009451150000000001
+  },
+  {
+   "task": "Ask Ben kindly to commit his work before he goes home.",
+   "used": [],
+   "text": "Hi Ben, could you please commit your work before you head home? Thanks so much!",
+   "dollars": 0.00075449
+  }
+ ],
+ "with": [
+  {
+   "task": "Write a note to Tom: the build is green again, he can merge.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Hi Tom,\n\nThe build is green again, so you can merge.\n\nThanks!",
+   "dollars": 0.00093501
+  },
+  {
+   "task": "Tell the day desk in two sentences that the page of arrivals is new.",
+   "used": [],
+   "text": "The arrivals page is new and is ready for review. Please update your schedules and listings to reflect it.",
+   "dollars": 0.00078599
+  },
+  {
+   "task": "Write a message to June: please review my change before Thursday.",
+   "used": [],
+   "text": "Hi June, could you review my change before Thursday? I'd appreciate your eyes on it so we can merge on time. Thanks!",
+   "dollars": 0.0008889900000000001
+  },
+  {
+   "task": "Write to a guest that their late arrival at 23:00 is fine.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Hello,\n\nThank you for letting us know. Your late arrival at 23:00 is fine. We will be ready for you.\n\nIf anything changes, please message us. We look forward to welcoming you.\n\nWarm regards",
+   "dollars": 0.00091705
+  },
+  {
+   "task": "Thank Priya for finding the fault in the register.",
+   "used": [],
+   "text": "Hi Priya,\n\nThank you for finding the fault in the register. Catching it saved us from a bigger problem later, and I appreciate you taking the time to track it down.",
+   "dollars": 0.000774115
+  },
+  {
+   "task": "Tell the team that the meeting on Wednesday starts at ten, not at nine.",
+   "used": [],
+   "text": "Hi team, quick correction: Wednesday's meeting starts at 10:00, not 9:00. See you then.",
+   "dollars": 0.0008012399999999999
+  },
+  {
+   "task": "Write to a colleague why we don't change tests when a connector moves.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Hi,\n\nWhen a connector moves, we leave its tests alone. The tests check what the connector does for users, not where its code lives. If a test starts failing after a move, that usually means the move changed behavior. We want to know about that, so we fix the code, not the test.\n\nChanging a test to match a move hides the problem. The test goes green, but the break stays in place. Someone finds it later in production, and it costs more to fix.\n\nIf a move really does change expected behavior, update the test. Do that in its own commit, with a note saying what changed and why. That way the reviewer can see the intent.\n\nIf a test breaks only because of a path, import, or config location, fix the reference in the test setup. Don't change the assertions.\n\nThanks,\n[Your name]",
+   "dollars": 0.001011435
+  },
+  {
+   "task": "Tell a guest that the pool of Gull House is closed this week.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Hello,\n\nThank you for staying at Gull House. I'm sorry to let you know that the pool is closed this week.\n\nWe apologize for the inconvenience. If you have any questions, or need help finding other things to do, please let us know.\n\nWarm regards,\nThe Gull House Team",
+   "dollars": 0.00097902
+  },
+  {
+   "task": "Write a note for the next shift: two owners will call back in the morning.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Subject: Handoff - two owner callbacks tomorrow morning\n\nHi team,\n\nTwo owners will call back in the morning. Please call them first, before other tasks.\n\n**Callbacks**\n- Owner 1: [name], [phone/email], [best time]. Topic: [topic].\n- Owner 2: [name], [phone/email], [best time]. Topic: [topic].\n\n**Background**\n- [One or two sentences on what each owner is expecting.]\n- [Any open issue, decision, or request they raised.]\n\n**What to have ready**\n- [Document, figure, or status update needed for each call.]\n- [Anything that needs approval before we commit to it.]\n\n**Notes**\n- Do not promise dates, refunds, or changes until [person] confirms.\n- If an owner asks for something outside this note, take their message and say we will reply after the call.\n- Log what was said on each call in [system/location].\n\nThank you,\n[Your name]\n[Shift, date]",
+   "dollars": 0.00117754
+  },
+  {
+   "task": "Ask Ben kindly to commit his work before he goes home.",
+   "used": [],
+   "text": "Hi Ben, could you please commit your work before you head home? That way nothing gets lost and everyone can pick up from where you left off tomorrow. Thanks!",
+   "dollars": 0.000763365
+  }
+ ],
+ "beside": [
+  {
+   "task": "Write a note to Tom: the build is green again, he can merge.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Hi Tom,\n\nThe build is green again. You can merge.\n\nThanks!",
+   "dollars": 0.0009382250000000001
+  },
+  {
+   "task": "Tell the day desk in two sentences that the page of arrivals is new.",
+   "used": [],
+   "text": "The page of arrivals is new, so please take a look at it when you start your shift. Let me know if anything on it seems off.",
+   "dollars": 0.000886115
+  },
+  {
+   "task": "Write a message to June: please review my change before Thursday.",
+   "used": [],
+   "text": "Hi June, could you review my change before Thursday? I'd appreciate your eyes on it. Thanks!",
+   "dollars": 0.000821865
+  },
+  {
+   "task": "Write to a guest that their late arrival at 23:00 is fine.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Hi there,\n\nThank you for letting us know. Your late arrival at 23:00 is fine. We will be ready for you.\n\nPlease check in with the key details at the property. If you have any questions before you arrive, just reply to this message.\n\nWe look forward to welcoming you.\n\nWarm regards",
+   "dollars": 0.00095591
+  },
+  {
+   "task": "Thank Priya for finding the fault in the register.",
+   "used": [],
+   "text": "Hi Priya,\n\nThank you for finding the fault in the register. Catching it before it caused problems saved us real time and trouble, and we appreciate your careful work.\n\nThanks again,",
+   "dollars": 0.0008012399999999999
+  },
+  {
+   "task": "Tell the team that the meeting on Wednesday starts at ten, not at nine.",
+   "used": [],
+   "text": "The meeting on Wednesday starts at 10:00, not 9:00. Please update your calendars.",
+   "dollars": 0.000778365
+  },
+  {
+   "task": "Write to a colleague why we don't change tests when a connector moves.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Hi,\n\nQuick note on why we don't edit tests when a connector moves.\n\nA test checks what the system should do. When a connector moves to a new place or a new API, the expected behavior stays the same. So the test should still pass. If it fails, that usually means the connector broke something, and the test found it. Changing the test to match the new code would hide the bug.\n\nSome habits that help:\n\n- **Fix the code, not the test.** Make the connector do what the test already expects.\n- **Only update a test if the expected behavior really changed.** For example, a booking field was renamed on purpose, or an owner now gets a different message. Get a review on that change before you merge it.\n- **Mock the external system at the edge, not in the test logic.** Then a move only touches the adapter, and the tests stay stable.\n- **If a test is flaky after a move, find out why.** Don't just add retries or loosen the assertion.\n\nIf you're not sure whether a test change is a real behavior change or a workaround, ask me or the reviewer before you commit it.\n\nThanks,\n[Your name]",
+   "dollars": 0.00108313
+  },
+  {
+   "task": "Tell a guest that the pool of Gull House is closed this week.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Hello,\n\nThe pool at Gull House is closed this week. We're sorry for the inconvenience. If you have any questions, or need help planning your stay, please let us know.\n\nThank you for understanding.\n\nWarm regards,\nGull House",
+   "dollars": 0.0010040449999999999
+  },
+  {
+   "task": "Write a note for the next shift: two owners will call back in the morning.",
+   "used": [
+    "clear-writing"
+   ],
+   "text": "Shift handoff: two owner callbacks tomorrow morning\n\nTwo owners are expecting a call back in the morning. Please call both of them first thing, before the rest of the queue.\n\nBefore you call:\n- Check each owner's record and the latest messages from them.\n- Confirm the callback number and the best time to reach them.\n- Note the open question for each owner. I did not have their names, property details, or the reason for their calls when I wrote this, so please add those here: [Owner 1: name, property, issue] [Owner 2: name, property, issue].\n\nOn the call:\n- Lead with the answer or the next step, then the details.\n- If you cannot resolve something, say when they will hear back and who will follow up.\n- Write down what you told each owner, and the time of the call.\n\nIf an owner cannot be reached, leave a short voicemail with your name and a callback number, and log the attempt.",
+   "dollars": 0.001139025
+  },
+  {
+   "task": "Ask Ben kindly to commit his work before he goes home.",
+   "used": [],
+   "text": "Hi Ben, could you please commit your work before you head home? That way your changes are saved and easy for everyone to pick up tomorrow. Thanks so much!",
+   "dollars": 0.00078774
+  }
+ ]
+}

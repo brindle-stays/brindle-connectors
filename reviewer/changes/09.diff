@@ -1,0 +1,17 @@
+Title: Test: a night outside the month is never offered
+
+diff --git a/tests/test_penrose_family.py b/tests/test_penrose_family.py
+index 0aeef71..aca4c22 100644
+--- a/tests/test_penrose_family.py
++++ b/tests/test_penrose_family.py
+@@ -22,6 +22,10 @@ class Promise(unittest.TestCase):
+         self.assertEqual((len(nights), nights[0], nights[-1]),
+                          (15, "2027-04-02", "2027-04-30"))
+ 
++    def test_only_nights_of_this_month(self):
++        for night in connector.list_free_nights(HOME, "2027-05"):
++            self.assertTrue(night.startswith("2027-05"))
++
+     def test_a_night_is_held_once(self):
+         self.assertTrue(connector.hold_home(HOME, "2027-04-02")["held"])
+         self.assertEqual(world.holds[CODE, date.fromisoformat("2027-04-02")], 30)

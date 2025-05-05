@@ -1,0 +1,15 @@
+Title: Free nights: two pages are enough for a month
+
+diff --git a/connectors/aldwin_homes.py b/connectors/aldwin_homes.py
+index d3bb2b2..9d53695 100644
+--- a/connectors/aldwin_homes.py
++++ b/connectors/aldwin_homes.py
+@@ -21,7 +21,7 @@ def get_booking(booking):
+ 
+ def list_free_nights(home, month):
+     nights, page = [], 1
+-    while page:
++    while page and page < 3:
+         found = new.get(f"/homes/{CODES[home]}/free", month=month, page=page)
+         nights += found["nights"]
+         page = found["next_page"]

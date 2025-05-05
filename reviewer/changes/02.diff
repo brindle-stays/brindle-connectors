@@ -1,0 +1,31 @@
+Title: Holds and damages: a fresh key for every request
+
+diff --git a/connectors/varley_homes.py b/connectors/varley_homes.py
+index 104ff09..7c4d803 100644
+--- a/connectors/varley_homes.py
++++ b/connectors/varley_homes.py
+@@ -1,4 +1,6 @@
+ """The homes of Varley Homes, through Stayline."""
++from uuid import uuid4
++
+ from stayline import new
+ 
+ CODES = {
+@@ -28,7 +30,7 @@ def list_free_nights(home, month):
+ 
+ 
+ def hold_home(home, night):
+-    answer = new.post(f"/homes/{CODES[home]}/holds", key=f"hold {home} {night}",
++    answer = new.post(f"/homes/{CODES[home]}/holds", key=str(uuid4()),
+                       night=night, seconds=45 * 60)
+     return {"held": answer["held"]}
+ 
+@@ -41,7 +43,7 @@ def change_price(home, night, dollars):
+ 
+ def report_damage(home, text):
+     urgent = any(word in text.lower() for word in URGENT)
+-    answer = new.post(f"/homes/{CODES[home]}/damages", key=f"damage {home} {text}",
++    answer = new.post(f"/homes/{CODES[home]}/damages", key=str(uuid4()),
+                       text=text, urgent=urgent)
+     return {"number": answer["id"], "urgent": urgent}
+ 

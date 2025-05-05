@@ -1,0 +1,8 @@
+{
+ "hit": 1,
+ "what": "Gale Cottages check failed: list_free_nights returned only the first page, 10 of 14 nights",
+ "cause": "Commit 35bf3d9 dropped the next_page loop in connectors/gale_cottages.py; Stayline returns 10 nights per page.",
+ "where": "our connectors",
+ "not_sure": "Fix restores the loop but is unverified: Bash was disabled, so the check was not run and nothing is committed.",
+ "cents": 0.3
+}

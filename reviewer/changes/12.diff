@@ -1,0 +1,12 @@
+Title: Say in the docs whom to call when Stayline is down
+
+diff --git a/docs/new-interface.md b/docs/new-interface.md
+index 02d25ff..f031f7b 100644
+--- a/docs/new-interface.md
++++ b/docs/new-interface.md
+@@ -37,3 +37,5 @@ After that day every call fails.
+ - Every `post` needs a `key`. The same key twice changes nothing the second time, so it
+   names what is asked: `f"hold {home} {night}"`.
+ - The codes of the homes stay the same.
++- When Stayline doesn't answer: the day desk calls their hotline, the number is in the
++  desk's folder.

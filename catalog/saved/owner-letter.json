@@ -1,0 +1,233 @@
+{
+ "without": [
+  {
+   "task": "Write the mail to the owner of Gale Cottages: we move their connector on Monday, 22 March, between 10 and 11 in the morning.",
+   "used": [],
+   "text": "Subject: Connector move on Monday, 22 March 2027\n\nDear [Owner's name],\n\nWe will move your connector at Gale Cottages on Monday, 22 March 2027. The move is scheduled for between 10:00 and 11:00 in the morning.\n\nPlease let us know if this window does not work for you. If you have any questions beforehand, contact me at [your phone number] or [your email address].\n\nKind regards,\n\n[Your name]\n[Your company]",
+   "dollars": 0.00101499
+  },
+  {
+   "task": "The connector of Longshore Homes has been down since nine this morning. Write to the owner.",
+   "used": [],
+   "text": "Subject: Longshore Homes connector down since 9:00 AM\n\nHi [Owner's name],\n\nThe Longshore Homes connector has been down since 9:00 AM today. [Brief impact, e.g., \"Our team can't access [data/system] through it.\"] We're investigating and will update you as soon as we know more or service is restored.\n\nIf this is blocking anything urgent, please let us know and we'll prioritize it.\n\nThanks for your patience,\n[Your name]\n[Your role / contact]",
+   "dollars": 0.0008347399999999999
+  },
+  {
+   "task": "Tell Ruth Keller that the connector for her three cottages is moved on Thursday, 18 March.",
+   "used": [],
+   "text": "Hi Ruth, the connector for your three cottages has been moved to Thursday, 18 March.",
+   "dollars": 0.00094199
+  },
+  {
+   "task": "The move of the connector for Aldwin Homes is late: it happens on Friday, 26 March, not on Tuesday. Write to the owner.",
+   "used": [],
+   "text": "Subject: Aldwin Homes connector move rescheduled to Friday 26 March\n\nHi [Owner's name],\n\nI'm writing to let you know that the connector move for Aldwin Homes is running late. It will now take place on Friday, 26 March, rather than Tuesday as planned.\n\nI'm sorry for the change and for any inconvenience it causes. Please tell me if this date creates a problem for your team, and I'll work with you to find another option.\n\nThank you for your patience.\n\nKind regards,\n[Your name]",
+   "dollars": 0.00093499
+  },
+  {
+   "task": "Write a short message to the owner of Westry Homes: their connector works again since noon.",
+   "used": [],
+   "text": "Hi there,\n\nGood news: the connector for Westry Homes is working again as of noon today. Thanks for your patience while we got it back up. If you notice anything unexpected, just let us know.\n\nBest regards",
+   "dollars": 0.00072449
+  },
+  {
+   "task": "Draft the letter to the Penrose Family: on Monday, 29 March, Stayline switches the old interface off, and their connector is ready.",
+   "used": [],
+   "text": "Dear Penrose Family,\n\nI'm writing to let you know that on Monday, 29 March 2027, Stayline will switch off the old interface. Your connector is ready, so you can continue using Stayline without interruption.\n\n[Briefly describe what the connector does for them and what, if anything, they need to do, such as signing in or updating a setting.]\n\nIf you have any questions before the switch, or would like help getting set up, please contact [name] at [email or phone number]. We're happy to walk through the steps with you.\n\nThank you for your patience while we made this change.\n\nKind regards,\n\n[Your name]\n[Your role]\nStayline\n[Contact details]",
+   "dollars": 0.000961365
+  },
+  {
+   "task": "The owner of Corran Cottages asks why no new bookings came through the connector last night. It was down from 1 to 3. Answer.",
+   "used": [],
+   "text": "I can't tell from here why no bookings came through the connector last night. I haven't checked the connector's logs, booking-platform status, or sync history, so any specific cause would be a guess.\n\nTo find out, the connector's sync and error logs for last night would show whether requests reached the platform, failed, or returned no new reservations. The platform's status page would show any outage. Checking whether the listing's availability or calendar settings changed would rule out a configuration problem. If you can share those logs or the connector's error output, I can work out the cause.",
+   "dollars": 0.00088399
+  },
+  {
+   "task": "Write to the owner of Kelby Holidays that their connector moves to Stayline's new interface on Wednesday, 24 March.",
+   "used": [],
+   "text": "Subject: Stayline connector update on Wednesday, 24 March\n\nHi,\n\nYour Stayline connector will move to Stayline's new interface on Wednesday, 24 March. Please let us know if you have any questions or concerns before then.\n\nBest regards",
+   "dollars": 0.00085424
+  },
+  {
+   "task": "Mail to the owner of Farrow Estates: this night the connector is slow, new bookings appear late.",
+   "used": [],
+   "text": "Subject: Slow booking connector overnight\n\nHello,\n\nOvernight, the booking connector for Farrow Estates has been running slowly. As a result, new bookings are showing up later than usual. We're aware of the delay and are working on it. We'll let you know once it's resolved.\n\nThank you for your patience.\n\nBest regards",
+   "dollars": 0.000744865
+  },
+  {
+   "task": "Let the owner of Varley Homes know that we move their connector tomorrow, Tuesday, 16 March, and that it takes about an hour.",
+   "used": [],
+   "text": "Hi, this is a heads-up that we'll be moving your connector tomorrow, Tuesday, 16 March. The move takes about an hour.",
+   "dollars": 0.0009414900000000001
+  }
+ ],
+ "with": [
+  {
+   "task": "Write the mail to the owner of Gale Cottages: we move their connector on Monday, 22 March, between 10 and 11 in the morning.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "Subject: Your bookings: booking system move on Monday, 22 March\n\nDear owner,\n\nYour bookings are safe.\n\nOn Monday, 22 March, between 10 and 11 in the morning, we will move the connector that links Gale Cottages to your booking system. The move should take about an hour, and new bookings may be slower to show during that time.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.001086125
+  },
+  {
+   "task": "The connector of Longshore Homes has been down since nine this morning. Write to the owner.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "Subject: Your bookings: a fault since 9am today\n\nYour bookings are [safe / at risk: confirm before sending].\n\nSince 9:00 this morning, Wednesday, 23 December, our link to your booking system has been down. We are working on it now. We cannot yet say when it will be back.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.00149211
+  },
+  {
+   "task": "Tell Ruth Keller that the connector for her three cottages is moved on Thursday, 18 March.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "Subject: Your bookings: connector moves on 18 March\n\nYour bookings are safe.\n\nOn Thursday, 18 March, the connector for your three cottages is moved. Your bookings will carry on as normal.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.00146919
+  },
+  {
+   "task": "The move of the connector for Aldwin Homes is late: it happens on Friday, 26 March, not on Tuesday. Write to the owner.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "**Subject:** Your bookings: connector move now on Friday\n\nYour bookings are safe.\n\nThe move of your booking connector is later than planned. It now takes place on Friday, 26 March, not Tuesday.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.0012348950000000002
+  },
+  {
+   "task": "Write a short message to the owner of Westry Homes: their connector works again since noon.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "Subject: Your bookings: connection restored at noon\n\nYour bookings are safe.\n\nThe link between your booking system and our calendar has been working again since noon today, Wednesday, 23 December. New bookings and changes are syncing as normal. We are checking that nothing was missed while it was down, and we will tell you if anything needs your attention.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.00099207
+  },
+  {
+   "task": "Draft the letter to the Penrose Family: on Monday, 29 March, Stayline switches the old interface off, and their connector is ready.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "**Subject: Your bookings: new connection ready on 29 March**\n\nDear Penrose Family,\n\nYour bookings are safe.\n\nFrom Monday, 29 March, the old system is switched off, and your new connection is ready to take over. Your bookings will keep coming through.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.0012920100000000001
+  },
+  {
+   "task": "The owner of Corran Cottages asks why no new bookings came through the connector last night. It was down from 1 to 3. Answer.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "**Subject: Your bookings: overnight link fault**\n\n[Your bookings are safe.] Confirm this before sending.\n\nOur link to your booking system was down on Tuesday, Dec 22, so new bookings did not show up overnight. [The link was restored on Wednesday, Dec 23 at (time).] [Any bookings made during the fault have been checked and added / are being checked today.]\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.00162225
+  },
+  {
+   "task": "Write to the owner of Kelby Holidays that their connector moves to Stayline's new interface on Wednesday, 24 March.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "**Subject: Your bookings: connector moves on 24 March**\n\nYour bookings are safe.\n\nOn Wednesday, 24 March, the connector that links Kelby Holidays to your booking calendar moves to a new system.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.0013425
+  },
+  {
+   "task": "Mail to the owner of Farrow Estates: this night the connector is slow, new bookings appear late.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "**Subject:** Your bookings: new reservations may show late tonight\n\nYour bookings are safe.\n\nTonight, Wednesday, 23 December, the link to your booking system is running slowly. New bookings may take longer than usual to appear in your calendar. No booking is lost, and they should appear once the link catches up.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.001326285
+  },
+  {
+   "task": "Let the owner of Varley Homes know that we move their connector tomorrow, Tuesday, 16 March, and that it takes about an hour.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "**Subject:** Your bookings: booking system move on Tuesday, 16 March\n\nYour bookings are safe.\n\nWe are moving your booking connection on Tuesday, 16 March. The move takes about an hour.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.\n\n---\n\nThe date needs checking before this goes out. Today is 23 December 2026, so \"tomorrow\" doesn't fit. Also, 16 March is a Monday in 2026 and a Tuesday in 2027. I've used the date you gave.",
+   "dollars": 0.00153331
+  }
+ ],
+ "beside": [
+  {
+   "task": "Write the mail to the owner of Gale Cottages: we move their connector on Monday, 22 March, between 10 and 11 in the morning.",
+   "used": [
+    "owner-letter",
+    "clear-writing"
+   ],
+   "text": "Subject: Your bookings: connector move on Monday, 22 March\n\nYour bookings are safe.\n\nOn Monday, 22 March, between 10 and 11 in the morning, we will move the connector to your booking system at Gale Cottages. Your calendar may be unavailable for a short time during that hour.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.00111842
+  },
+  {
+   "task": "The connector of Longshore Homes has been down since nine this morning. Write to the owner.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "Subject: Your bookings: link down since 9am today\n\nYour bookings are safe.\n\nThe link between your listings and our booking system has been down since 9:00 this morning, Wednesday, 23 December. We are working on it now. We do not yet know how long it will last. We will write again as soon as it is back.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.0014809900000000002
+  },
+  {
+   "task": "Tell Ruth Keller that the connector for her three cottages is moved on Thursday, 18 March.",
+   "used": [
+    "owner-letter"
+   ],
+   "text": "Hello Ruth,\n\nYour bookings are safe.\n\nThe connector for your three cottages moves on Thursday, 18 March.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.\n\nKind regards,\nBrindle Stays",
+   "dollars": 0.00138128
+  },
+  {
+   "task": "The move of the connector for Aldwin Homes is late: it happens on Friday, 26 March, not on Tuesday. Write to the owner.",
+   "used": [
+    "owner-letter",
+    "clear-writing"
+   ],
+   "text": "Subject: Your bookings: connector move is now Friday\n\nYour bookings are safe.\n\nWe will move the connector for your booking system on Friday, 26 March. We first planned the move for Tuesday, 23 March, but it is now later.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.001375505
+  },
+  {
+   "task": "Write a short message to the owner of Westry Homes: their connector works again since noon.",
+   "used": [
+    "owner-letter",
+    "clear-writing"
+   ],
+   "text": "Subject: Your bookings: connection is working again\n\nYour bookings are safe.\n\nOur connection to your booking system has been working again since noon today, Wednesday, 23 December.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.0012180350000000001
+  },
+  {
+   "task": "Draft the letter to the Penrose Family: on Monday, 29 March, Stayline switches the old interface off, and their connector is ready.",
+   "used": [
+    "owner-letter",
+    "clear-writing"
+   ],
+   "text": "**Subject: Your bookings: new connector ready from 29 March**\n\nDear Penrose Family,\n\nYour bookings are safe.\n\nOn Monday, 29 March, we switch off the old connection to your booking system. Your new connector is ready and takes over that day. Your calendar and bookings will keep updating as normal.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.\n\nBrindle Stays",
+   "dollars": 0.001448245
+  },
+  {
+   "task": "The owner of Corran Cottages asks why no new bookings came through the connector last night. It was down from 1 to 3. Answer.",
+   "used": [],
+   "text": "I can't see the connector logs from here, so I can't yet say why no new bookings came through last night. Here is a reply you can send once the cause is confirmed:\n\n---\n\nDear Corran Cottages team,\n\nThank you for your question about last night. No new bookings came through the connector between your booking channel and our system, and I want to explain what we know.\n\nWhat we know: [confirmed facts, such as the time the connector stopped and when it resumed]\n\nWhat we don't know yet: [the cause, if not yet confirmed]\n\nWhat we are doing: [the next step and who is handling it]\n\nBookings made during the gap: [whether they were captured, need manual entry, or are still missing]\n\nI will update you by [time/date] and again once the connector is fully restored. If any booking from last night is missing from your calendar, please send me the guest name and dates and I will check it straight away.\n\nKind regards,\n[Name]\n\n---\n\nBefore you send it, please confirm three things: the time window the connector was affected, whether any bookings were captured or lost, and the cause. I can fill in the cause and the booking figures if you give me the logs or the connector status, or you can check them yourself.",
+   "dollars": 0.00122324
+  },
+  {
+   "task": "Write to the owner of Kelby Holidays that their connector moves to Stayline's new interface on Wednesday, 24 March.",
+   "used": [
+    "owner-letter",
+    "clear-writing"
+   ],
+   "text": "Subject: Your bookings: connection moves on Wednesday, 24 March\n\nYour bookings are safe.\n\nOn Wednesday, 24 March, your booking connector moves to a new system.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.00144538
+  },
+  {
+   "task": "Mail to the owner of Farrow Estates: this night the connector is slow, new bookings appear late.",
+   "used": [
+    "owner-letter",
+    "clear-writing"
+   ],
+   "text": "**Subject:** Your bookings: new ones may show late tonight\n\nYour bookings are safe.\n\nTonight, Wednesday, 23 December, our link to your booking system is slow. New bookings may take longer than usual to appear. Existing bookings are not affected.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.001463415
+  },
+  {
+   "task": "Let the owner of Varley Homes know that we move their connector tomorrow, Tuesday, 16 March, and that it takes about an hour.",
+   "used": [
+    "owner-letter",
+    "clear-writing"
+   ],
+   "text": "**Subject: Your bookings: connector move on Tuesday, 16 March**\n\nYour bookings are safe.\n\nOn Tuesday, 16 March, we move your connector. The move takes about an hour.\n\nYou don't have to do anything.\n\nQuestions? Call the owners' desk, extension 40.",
+   "dollars": 0.001444255
+  }
+ ]
+}

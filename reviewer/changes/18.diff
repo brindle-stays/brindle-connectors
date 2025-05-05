@@ -1,0 +1,15 @@
+Title: Urgent words in alphabetical order
+
+diff --git a/connectors/birchall_family.py b/connectors/birchall_family.py
+index 8be9682..0b79ea3 100644
+--- a/connectors/birchall_family.py
++++ b/connectors/birchall_family.py
+@@ -6,7 +6,7 @@ CODES = {
+     "Great Moss Lodge": "BIR8-02",
+     "Great Willow Lodge": "BIR8-03",
+ }
+-URGENT = ("water", "heating")
++URGENT = ("heating", "water")
+ 
+ 
+ def get_booking(booking):

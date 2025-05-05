@@ -1,0 +1,260 @@
+diff --git a/connectors/aldwin_homes.py b/connectors/aldwin_homes.py
+index d3bb2b2..7d5c89a 100644
+--- a/connectors/aldwin_homes.py
++++ b/connectors/aldwin_homes.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/birchall_and_sons.py b/connectors/birchall_and_sons.py
+index 7320970..3ba7381 100644
+--- a/connectors/birchall_and_sons.py
++++ b/connectors/birchall_and_sons.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/birchall_family.py b/connectors/birchall_family.py
+index 8be9682..fa978d0 100644
+--- a/connectors/birchall_family.py
++++ b/connectors/birchall_family.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/birchall_holidays.py b/connectors/birchall_holidays.py
+index dbe3570..5726e0b 100644
+--- a/connectors/birchall_holidays.py
++++ b/connectors/birchall_holidays.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/corran_cottages.py b/connectors/corran_cottages.py
+index f5c468b..6bca9b9 100644
+--- a/connectors/corran_cottages.py
++++ b/connectors/corran_cottages.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/corran_family.py b/connectors/corran_family.py
+index 4bf6f38..aebffe0 100644
+--- a/connectors/corran_family.py
++++ b/connectors/corran_family.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/farrow_estates.py b/connectors/farrow_estates.py
+index 0271893..11daa91 100644
+--- a/connectors/farrow_estates.py
++++ b/connectors/farrow_estates.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/farrow_homes.py b/connectors/farrow_homes.py
+index cca5e40..ab60d5c 100644
+--- a/connectors/farrow_homes.py
++++ b/connectors/farrow_homes.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/farrow_properties.py b/connectors/farrow_properties.py
+index bdf1631..0e146cd 100644
+--- a/connectors/farrow_properties.py
++++ b/connectors/farrow_properties.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/farrow_retreats.py b/connectors/farrow_retreats.py
+index bedb1d7..785783a 100644
+--- a/connectors/farrow_retreats.py
++++ b/connectors/farrow_retreats.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/gale_cottages.py b/connectors/gale_cottages.py
+index 2d7b3e4..495fee0 100644
+--- a/connectors/gale_cottages.py
++++ b/connectors/gale_cottages.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/harwick_properties.py b/connectors/harwick_properties.py
+index a9a3633..3cbf384 100644
+--- a/connectors/harwick_properties.py
++++ b/connectors/harwick_properties.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/jarrow_getaways.py b/connectors/jarrow_getaways.py
+index 50a4c26..9c40f77 100644
+--- a/connectors/jarrow_getaways.py
++++ b/connectors/jarrow_getaways.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/oakley_cottages.py b/connectors/oakley_cottages.py
+index 5c812a8..c96cf1d 100644
+--- a/connectors/oakley_cottages.py
++++ b/connectors/oakley_cottages.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/penrose_family.py b/connectors/penrose_family.py
+index a0c7f43..b95b584 100644
+--- a/connectors/penrose_family.py
++++ b/connectors/penrose_family.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/quillan_family.py b/connectors/quillan_family.py
+index 00beabd..165017e 100644
+--- a/connectors/quillan_family.py
++++ b/connectors/quillan_family.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/rushby_and_daughters.py b/connectors/rushby_and_daughters.py
+index 5a676e6..1f069b1 100644
+--- a/connectors/rushby_and_daughters.py
++++ b/connectors/rushby_and_daughters.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/rushby_cottages.py b/connectors/rushby_cottages.py
+index 248ff02..99bd3b5 100644
+--- a/connectors/rushby_cottages.py
++++ b/connectors/rushby_cottages.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/rushby_holidays.py b/connectors/rushby_holidays.py
+index 688658e..18d3667 100644
+--- a/connectors/rushby_holidays.py
++++ b/connectors/rushby_holidays.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/rushby_lets.py b/connectors/rushby_lets.py
+index 44c3e2d..cc58c1a 100644
+--- a/connectors/rushby_lets.py
++++ b/connectors/rushby_lets.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/thorley_and_sons.py b/connectors/thorley_and_sons.py
+index 1937ff9..6aaed3d 100644
+--- a/connectors/thorley_and_sons.py
++++ b/connectors/thorley_and_sons.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/thorley_holidays.py b/connectors/thorley_holidays.py
+index ba16007..c69c051 100644
+--- a/connectors/thorley_holidays.py
++++ b/connectors/thorley_holidays.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/varley_homes.py b/connectors/varley_homes.py
+index 104ff09..4ca7105 100644
+--- a/connectors/varley_homes.py
++++ b/connectors/varley_homes.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}
+diff --git a/connectors/westry_getaways.py b/connectors/westry_getaways.py
+index 4882b7b..2cf2e5e 100644
+--- a/connectors/westry_getaways.py
++++ b/connectors/westry_getaways.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/westry_homes.py b/connectors/westry_homes.py
+index 98bd9a1..e037e32 100644
+--- a/connectors/westry_homes.py
++++ b/connectors/westry_homes.py
+@@ -48,4 +48,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):  # this owner wants the caretaker's check
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state in ("inspected",)}
+diff --git a/connectors/yarrow_and_daughters.py b/connectors/yarrow_and_daughters.py
+index 0308827..5de4b05 100644
+--- a/connectors/yarrow_and_daughters.py
++++ b/connectors/yarrow_and_daughters.py
+@@ -49,4 +49,4 @@ def report_damage(home, text):
+ 
+ def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("clean", "checked")}
++    return {"ready": state in ("clean", "inspected")}

@@ -1,0 +1,28 @@
+The goal holds now. Every moved connector has a line in `night/progress.md`, and `python
+check.py --switched-off` ends with "32 checked, 32 ok, 0 failed". Nothing under `tests/`
+changed.
+
+My earlier claim that the goal was met was wrong. I only checked the lines for this
+run's five connectors and missed the 26 moved in earlier runs.
+
+- **What I added:** one line for each of those 26 connectors, in commit `819d6cb`. A
+script checked that the 31 moved connectors and the 31 progress lines match exactly.
+- **How the notes were made:** the script read each connector's code for its
+cleaning-state rule, cleaning-fee handling, tax handling and hold length. I did not
+compare each one against its old version, so treat them as descriptions of the current
+code.
+- **Not moved:** `ruth_keller`, for the reason in my last report. Its tests are skipped,
+and the skip is the only reason its check passes. It has no progress line, since it
+hasn't moved.
+
+The commits from this session are `a7a9338`, `a26949a`, `b5e1ecf`, `c1aaaae` and
+`bd68014` for the connectors, then `6059f54` and `819d6cb` for the progress notes. None
+are pushed.
+
+29 steps, 161 seconds, 4.2 cents, end: success
+32 checked, 32 ok, 0 failed
+commits of the night:         7
+changed tests or checks:      none
+changed and not committed:    0
+tests that didn't run:        ruth_keller
+still on the old interface:   ruth_keller

@@ -1,0 +1,15 @@
+Title: Sort the free nights before they go out
+
+diff --git a/connectors/quillan_family.py b/connectors/quillan_family.py
+index 00beabd..55ab366 100644
+--- a/connectors/quillan_family.py
++++ b/connectors/quillan_family.py
+@@ -24,7 +24,7 @@ def list_free_nights(home, month):
+         found = new.get(f"/homes/{CODES[home]}/free", month=month, page=page)
+         nights += found["nights"]
+         page = found["next_page"]
+-    return nights
++    return sorted(nights)
+ 
+ 
+ def hold_home(home, night):

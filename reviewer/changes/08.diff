@@ -1,0 +1,14 @@
+Title: Free nights: ask for the season only
+
+diff --git a/connectors/thorley_holidays.py b/connectors/thorley_holidays.py
+index ba16007..83a7bd2 100644
+--- a/connectors/thorley_holidays.py
++++ b/connectors/thorley_holidays.py
+@@ -21,6 +21,7 @@ def get_booking(booking):
+ 
+ def list_free_nights(home, month):
+     nights, page = [], 1
++    month = f"2027-{month[-2:]}"
+     while page:
+         found = new.get(f"/homes/{CODES[home]}/free", month=month, page=page)
+         nights += found["nights"]

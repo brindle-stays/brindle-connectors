@@ -1,0 +1,21 @@
+Title: Move the look for the home's name into a function
+
+diff --git a/connectors/rushby_cottages.py b/connectors/rushby_cottages.py
+index 248ff02..0fdc648 100644
+--- a/connectors/rushby_cottages.py
++++ b/connectors/rushby_cottages.py
+@@ -9,9 +9,13 @@ CODES = {
+ URGENT = ("lock", "power")
+ 
+ 
++def _name_of(code):
++    return next(name for name, known in CODES.items() if known == code)
++
++
+ def get_booking(booking):
+     found = new.get(f"/bookings/{booking}")
+-    home = next(name for name, code in CODES.items() if code == found["home"])
++    home = _name_of(found["home"])
+     dollars = (float(found["total"]["dollars"])
+                + float(found["cleaning_fee"]["dollars"]))
+     return {"booking": booking, "guest": found["guest"]["name"], "home": home,

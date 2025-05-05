@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python check.py *)",
+      "Bash(python -m unittest *)",
+      "Bash(python split/claims.py *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)"
+    ]
+  },
+  "attribution": { "commit": "", "pr": "" }
+}

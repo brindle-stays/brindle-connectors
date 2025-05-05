@@ -1,0 +1,8 @@
+{
+ "hit": 17,
+ "what": "17 connectors fail their check: each one's ready-test looks for the state \"checked\", which the supplier no longer sends.",
+ "cause": "Commit 2f98c63 changed stayline/new.py STATES from \"checked\" to \"inspected\", so cleaning state \"checked\" is no longer returned.",
+ "where": "the supplier",
+ "not_sure": "I did not run check.py, so I have not confirmed the full list of 17. I did not check whether the rename was intended by Stayline.",
+ "cents": 0.2
+}

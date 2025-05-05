@@ -1,0 +1,21 @@
+Title: Read the pages with a loop that ends itself
+
+diff --git a/connectors/harwick_properties.py b/connectors/harwick_properties.py
+index a9a3633..d9b6be6 100644
+--- a/connectors/harwick_properties.py
++++ b/connectors/harwick_properties.py
+@@ -21,11 +21,12 @@ def get_booking(booking):
+ 
+ def list_free_nights(home, month):
+     nights, page = [], 1
+-    while page:
++    while True:
+         found = new.get(f"/homes/{CODES[home]}/free", month=month, page=page)
+         nights += found["nights"]
+         page = found["next_page"]
+-    return nights
++        if not page:
++            return nights
+ 
+ 
+ def hold_home(home, night):

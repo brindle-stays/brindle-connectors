@@ -1,0 +1,8 @@
+{
+ "hit": 17,
+ "what": "cleaning_status fails: connectors check for \"checked\", but the new interface returns \"inspected\", so inspected homes read as not ready.",
+ "cause": "26 connectors in connectors/ listed \"checked\" as a ready state. Stayline's new.py returns \"inspected\" for that state.",
+ "where": "our connectors",
+ "not_sure": "Not run: no shell here, so check.py was not executed. Unclear if \"inspected\" is a supplier rename or a bug; docs/new-interface.md still says \"checked\".",
+ "cents": 1.6
+}

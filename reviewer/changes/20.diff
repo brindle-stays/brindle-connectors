@@ -1,0 +1,14 @@
+Title: Remove an import nobody uses
+
+diff --git a/arrivals.py b/arrivals.py
+index d95193d..d55a676 100644
+--- a/arrivals.py
++++ b/arrivals.py
+@@ -3,7 +3,6 @@
+ It keeps its list in a small database and shows it on http://localhost:8440.
+ --own   a port and a database for this folder only
+ """
+-import json
+ import sqlite3
+ import sys
+ from http.server import BaseHTTPRequestHandler, HTTPServer

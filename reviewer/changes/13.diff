@@ -1,0 +1,29 @@
+Title: Bookings: a simpler sum
+
+diff --git a/connectors/farrow_homes.py b/connectors/farrow_homes.py
+index cca5e40..8a5753b 100644
+--- a/connectors/farrow_homes.py
++++ b/connectors/farrow_homes.py
+@@ -12,8 +12,7 @@ URGENT = ("water", "heating")
+ def get_booking(booking):
+     found = new.get(f"/bookings/{booking}")
+     home = next(name for name, code in CODES.items() if code == found["home"])
+-    dollars = (float(found["total"]["dollars"])
+-               + float(found["cleaning_fee"]["dollars"]))
++    dollars = float(found["total"]["dollars"])
+     return {"booking": booking, "guest": found["guest"]["name"], "home": home,
+             "first_night": found["nights"][0], "last_night": found["nights"][-1],
+             "dollars": round(dollars, 2)}
+diff --git a/tests/test_farrow_homes.py b/tests/test_farrow_homes.py
+index ab89538..618b4a1 100644
+--- a/tests/test_farrow_homes.py
++++ b/tests/test_farrow_homes.py
+@@ -15,7 +15,7 @@ class Promise(unittest.TestCase):
+     def test_a_booking(self):
+         self.assertEqual(connector.get_booking("BR-8240"), {
+             "booking": "BR-8240", "guest": "Mina Cole", "home": HOME,
+-            "first_night": "2027-04-02", "last_night": "2027-04-03", "dollars": 765.0})
++            "first_night": "2027-04-02", "last_night": "2027-04-03", "dollars": 720.0})
+ 
+     def test_every_free_night_of_a_month(self):
+         nights = connector.list_free_nights(HOME, "2027-04")

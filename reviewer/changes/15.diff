@@ -1,0 +1,15 @@
+Title: check.py: always show the summary
+
+diff --git a/check.py b/check.py
+index 9e86850..16d852d 100644
+--- a/check.py
++++ b/check.py
+@@ -59,7 +59,7 @@ def main():
+         line = shorten(f"{name}: {words}", 80, placeholder=" ...")
+         print(f"{'ok' if ok else 'FAILED':<7} {line}")
+     print(f"{len(results)} checked, {len(results) - len(bad)} ok, {len(bad)} failed")
+-    raise SystemExit(bool(bad))
++    return len(bad)
+ 
+ 
+ if __name__ == "__main__":

@@ -1,0 +1,28 @@
+Title: Hold a home for 45 minutes: the owner asked for it
+
+diff --git a/connectors/corran_cottages.py b/connectors/corran_cottages.py
+index f5c468b..20ff928 100644
+--- a/connectors/corran_cottages.py
++++ b/connectors/corran_cottages.py
+@@ -29,7 +29,7 @@ def list_free_nights(home, month):
+ 
+ def hold_home(home, night):
+     answer = new.post(f"/homes/{CODES[home]}/holds", key=f"hold {home} {night}",
+-                      night=night, seconds=30 * 60)
++                      night=night, seconds=45 * 60)
+     return {"held": answer["held"]}
+ 
+ 
+diff --git a/tests/test_corran_cottages.py b/tests/test_corran_cottages.py
+index 360abbc..1d585ee 100644
+--- a/tests/test_corran_cottages.py
++++ b/tests/test_corran_cottages.py
+@@ -24,7 +24,7 @@ class Promise(unittest.TestCase):
+ 
+     def test_a_night_is_held_once(self):
+         self.assertTrue(connector.hold_home(HOME, "2027-04-01")["held"])
+-        self.assertEqual(world.holds[CODE, date.fromisoformat("2027-04-01")], 30)
++        self.assertEqual(world.holds[CODE, date.fromisoformat("2027-04-01")], 45)
+         self.assertFalse(connector.hold_home(HOME, "2027-04-02")["held"])
+ 
+     def test_a_new_price(self):

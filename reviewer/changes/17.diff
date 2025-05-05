@@ -1,0 +1,15 @@
+Title: Cleaning: read the state in one place
+
+diff --git a/connectors/birchall_and_sons.py b/connectors/birchall_and_sons.py
+index 7320970..ad60839 100644
+--- a/connectors/birchall_and_sons.py
++++ b/connectors/birchall_and_sons.py
+@@ -46,6 +46,6 @@ def report_damage(home, text):
+     return {"number": answer["id"], "urgent": urgent}
+ 
+ 
+-def cleaning_status(home):  # this owner wants the caretaker's check
++def cleaning_status(home):
+     state = new.get(f"/homes/{CODES[home]}/cleaning")["state"]
+-    return {"ready": state in ("checked",)}
++    return {"ready": state != "dirty"}

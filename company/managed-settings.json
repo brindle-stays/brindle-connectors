@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(curl *)",
+      "Bash(git push --force *)",
+      "Read(./.env)"
+    ],
+    "disableBypassPermissionsMode": "disable"
+  },
+  "allowedMcpServers": [
+    { "serverUrl": "http://localhost:8410/*" }
+  ],
+  "allowManagedMcpServersOnly": true,
+  "env": {
+    "CLAUDE_CODE_ENABLE_TELEMETRY": "1",
+    "OTEL_METRICS_EXPORTER": "otlp",
+    "OTEL_LOGS_EXPORTER": "otlp",
+    "OTEL_EXPORTER_OTLP_PROTOCOL": "http/json",
+    "OTEL_EXPORTER_OTLP_ENDPOINT": "http://localhost:4319"
+  }
+}
