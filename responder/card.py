@@ -12,7 +12,6 @@ from pathlib import Path
 from textwrap import fill
 
 HERE = Path(__file__).parent
-FEW = 3  # more broken connectors than this can't wait for the morning
 CARD = """# {headline}
 
 **Facts**
@@ -33,6 +32,9 @@ def check():
     """The build's own words, after the proposal. The agent's word doesn't count."""
     done = subprocess.run([sys.executable, "check.py"], capture_output=True, text=True)
     return done.returncode == 0, done.stdout.splitlines()[-1]
+
+
+FEW = 3  # more broken connectors than this can't wait for the morning
 
 
 def decide(branch, hit, repaired):
